@@ -5,7 +5,7 @@ _[download RaumserverInstaller for windows](http://bassmaniacs.com/data/appBinar
 _[download RaumserverInstaller for linux x64](http://bassmaniacs.com/data/appBinaries/raumserverInstaller/currentVersion/raumserverInstaller_linuxX64.zip)_
 
 * Be sure you have SSH Access to the raumfeld device you want to install the server  
-_For information how to get SSH-Access to a raumfeld device click [here](https://github.com)_
+_For information how to get SSH-Access to a raumfeld device click [here](https://github.com/wiki/How-to-get-SSH-Access-to-a-raumfeld-device)_
 
 * Start the installer, look at the Welcome page, donate ;-) and and click 'Next'
 
