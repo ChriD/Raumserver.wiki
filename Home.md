@@ -12,7 +12,7 @@ _Install the Deamon or Service onto a Linux/Windows device (non Raumfeld device)
 The Raumserver Daemon/Service depends on two projects 
 
 * [RaumkernelLib](https://github.com/ChriD/RaumkernelLib)  
-C/C++ Library which can be used to control the Raumfeld Multiroom System.
+_C/C++ Library which can be used to control the Raumfeld Multiroom System._
 * [RaumserverLib](https://github.com/ChriD/RaumserverLib)  
-C/C++ Library to control the Raumfeld Multiroom System via HTTP Requests (WebServer)
+_C/C++ Library to control the Raumfeld Multiroom System via HTTP Requests (WebServer)_
 
