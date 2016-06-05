@@ -2,8 +2,8 @@
 
 ## Getting started
 
-* [Automatic Install](installAuto.md) — Use the Installer Application to install the Raumserver Daemon onto an Raumfeld device.
-* [Manual Install](installManual.md) — Install the Deamon or Service onto a Linux/Windows device 
+* [Install on Raumfeld device via installer application](installAuto.md) — Use the Installer Application to install the Raumserver Daemon onto an Raumfeld device.
+* [Manual Install on windows or linux operating system](installManual.md) — Install the Deamon or Service onto a Linux/Windows device 
 
 ## Related projects
 
