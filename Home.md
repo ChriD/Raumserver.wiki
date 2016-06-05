@@ -4,7 +4,7 @@
 
 * [Install on Raumfeld device via installer application](Install-on-Raumfeld-device-via-installer-application)  
 _Use the Installer Application to install the Raumserver Daemon onto an Raumfeld device_
-* [Manual Install on windows or linux operating system](installManual.md)  
+* [Manual Install on windows or linux operating system](Manual-Install-on-windows-or-linux-operating-system)  
 _Install the Deamon or Service onto a Linux/Windows device (non Raumfeld device)_
 
 ## Related projects
