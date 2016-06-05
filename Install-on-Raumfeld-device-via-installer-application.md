@@ -1,8 +1,18 @@
 ### Install on Raumfeld device via installer application
 
-* Download the installer application for your operating system  
+* Download the installer application for your operating system and extract it  
 _[download RaumserverInstaller for windows](http://bassmaniacs.com/data/appBinaries/raumserverInstaller/currentVersion/raumserverInstaller_windows.zip)_  
-_[download RaumserverInstaller for linux x64](http://bassmaniacs.com/data/appBinaries/raumserverInstaller/currentVersion/raumserverInstaller_linuxX64.zip)_ 
+_[download RaumserverInstaller for linux x64](http://bassmaniacs.com/data/appBinaries/raumserverInstaller/currentVersion/raumserverInstaller_linuxX64.zip)_
 
 * Be sure you have SSH Access to the raumfeld device you want to install the server  
 _For information how to get SSH-Access to a raumfeld device click [here](https://github.com)_
+
+* Start the installer, look at the Welcome page, donate ;-) and and click 'Next'
+
+* Choose the network card which is connected to the network where the raumfeld devices resides and click 'Next'
+
+* Now the installer searches for online raumfeld devices. Wit till the prefered device ist listed. If your device is not listed be sure you have selected the correct network adapter and that the device(es) are online (started)
+
+* Choose the device you want to install the server to. There are icons on in the device list that informs you if there is ssh access to the device or if there is already a server installed. After you have chosen the device click 'Next'
+
+ 
