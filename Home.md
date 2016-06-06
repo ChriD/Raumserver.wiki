@@ -1,14 +1,17 @@
 
 
 ## Getting started
-
+### Install
 * [Install on Raumfeld device via installer application](Install-on-Raumfeld-device-via-installer-application)  
 _Use the Installer Application to install the Raumserver Daemon onto an Raumfeld device_
 * [Manual Install on windows or linux operating system](Manual-Install-on-windows-or-linux-operating-system)  
 _Install the Deamon or Service onto a Linux/Windows device (non Raumfeld device)_
-* [View available requests](availableRequests)
 
-## Changelog
+### Using the Server
+* [How do i use the server](How-do-i-use-the-server)  
+_Get Information how to put a request to the server_
+* [View available control and data requests](Available-control-and-data-requests)  
+_Get information about all available commands you can use with the server_
 
 ## Related projects
 
