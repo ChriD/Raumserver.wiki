@@ -8,7 +8,7 @@ _Use the Installer Application to install the Raumserver Daemon onto an Raumfeld
 _Install the Deamon or Service onto a Linux/Windows device (non Raumfeld device)_
 
 ### Using the Server
-* [How do i use the server](How-do-i-use-the-server)  
+* [How to use the server](How-to-use-the-server)  
 _Get Information how to put a request to the server_
 * [View available control and data requests](Available-control-and-data-requests)  
 _Get information about all available commands you can use with the server_
