@@ -1,4 +1,3 @@
-### Install on Raumfeld device via installer application
 
 * Download the installer application for your operating system and extract it  
 _[download RaumserverInstaller for windows](http://bassmaniacs.com/data/appBinaries/raumserverInstaller/currentVersion/raumserverInstaller_windows.zip)_  
