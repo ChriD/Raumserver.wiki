@@ -8,8 +8,8 @@ Control request are made on following url
 * next
 * prev
 
-##### Play  
-Examples:
+##### Play
+With the play request you can start playing the current loaded playlist for a zone or for all zones
 > http://10.0.0.8:8080/raumserver/controller/play?  
 > http://10.0.0.8:8080/raumserver/controller/play?id=Wohnzimmer
 
