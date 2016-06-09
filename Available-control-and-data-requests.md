@@ -1,6 +1,6 @@
 ## Control Requests
 Control request are made on following url  
-`http://[ip]:[port]/raumserver/controller/[reqestCommand]`
+`http://[ip]:[port]/raumserver/controller/[requestCommand]`
 
 ##### Play  
 Examples:
@@ -10,3 +10,5 @@ Examples:
 
 
 ## Data Requests
+Datarequest are made on following url  
+`http://[ip]:[port]/raumserver/data/[requestCommand]`
