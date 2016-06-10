@@ -17,7 +17,6 @@ With this request request you can pause playing the current playlist for a zone 
 http://10.0.0.1:8080/raumserver/controller/pause  
 http://10.0.0.1:8080/raumserver/controller/pause?id=Wohnzimmer
 
-* pause
 * next
 * prev
 
