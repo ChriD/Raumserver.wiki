@@ -33,13 +33,20 @@ With this request you can jump to the next track of the current playlist for a z
 * **prev**  
 With this request you can jump to the prev track of the current playlist for a zone or for all zones  
 `/raumserver/controller/prev`  
-`/raumserver/controller/prev?id=Wohnzimmer`
+`/raumserver/controller/prev?id=Wohnzimmer`  
 
 * **seekToTrack**
+With this request you can jump/seek to a track  
+You can use <b>trackIndex</b> <em>(trackIndex=3)</em> parameter to jump to the given index (first track in list = 0) 
+You can use <b>trackNumber</b> <em>(trackNumber=4)</em> parameter to jump to the given number(first track in list = 1)   
+`/raumserver/controller/seekToTrack?trackIndex=3&id=Wohnzimmer`  
+`/raumserver/controller/seekToTrack?trackNumber=4&id=Wohnzimmer`  
 
 * **seek**  
 
 * **setPlayMode**  
+
+* **sleepTimer**  
 
 * **setVolume**  
 With this request you can set the volume either for a whole zone or for a single room.  
@@ -107,8 +114,6 @@ To toggle mute the whole zone you have to add the <b>scope</b> <em>(scope=zone)<
 * **loadPlaylist**  
 
 * **loadUri**  
-
-* **sleepTimer**  
 
 ## Data Requests
 Data requests are always _sync_ requests and are made on following url  
