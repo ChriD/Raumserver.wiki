@@ -13,13 +13,19 @@ http://10.0.0.1:8080/raumserver/controller/stop
 http://10.0.0.1:8080/raumserver/controller/stop?id=Wohnzimmer
 
 * **pause**  
-With this request request you can pause playing the current playlist for a zone or for all zones  
+With this request you can pause playing the current playlist for a zone or for all zones  
 http://10.0.0.1:8080/raumserver/controller/pause  
 http://10.0.0.1:8080/raumserver/controller/pause?id=Wohnzimmer
 
-* next
-* prev
+* **next**  
+With this request you can jump to the next track of the current playlist for a zone or for all zones  
+http://10.0.0.1:8080/raumserver/controller/next  
+http://10.0.0.1:8080/raumserver/controller/next?id=Wohnzimmer
 
+* **prev**  
+With this request you can jump to the prev track of the current playlist for a zone or for all zones  
+http://10.0.0.1:8080/raumserver/controller/prev  
+http://10.0.0.1:8080/raumserver/controller/prev?id=Wohnzimmer
 
 
 ## Data Requests
