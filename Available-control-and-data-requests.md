@@ -35,6 +35,14 @@ With this request you can jump to the prev track of the current playlist for a z
 http://10.0.0.1:8080/raumserver/controller/prev  
 http://10.0.0.1:8080/raumserver/controller/prev?id=Wohnzimmer
 
+* **setVolume**  
+With this request you can set the volume either for a whole zone or for a single room.  
+To set the value for the whole zone you have to add the <b>scope</b> <em>(scope=zone)</em> parameter.  
+The volume may be set absolut or relative. For relative volume change you have to add the <b>relative</b> <em>(relative=true)</em> parameter  
+http://10.0.0.1:8080/raumserver/controller/setVolume?value=25  
+http://10.0.0.1:8080/raumserver/controller/setVolume?value=25&id=Wohnzimmer  
+http://10.0.0.1:8080/raumserver/controller/setVolume?value=25&id=Wohnzimmer&scope=zone  
+http://10.0.0.1:8080/raumserver/controller/setVolume?value=-5id=Wohnzimmer&scope=zone&relative=true  
 
 ## Data Requests
 Data requests are always _sync_ requests and are made on following url  
