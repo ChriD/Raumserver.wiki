@@ -1,4 +1,4 @@
-# Requests
+## Requests
 
 * [Control Requests](#control-requests)
 * [Data Requests](#data-requests)
