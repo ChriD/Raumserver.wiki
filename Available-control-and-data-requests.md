@@ -84,7 +84,11 @@ To unmute the whole zone you have to add the <b>scope</b> <em>(scope=zone)</em> 
 `/raumserver/controller/unMute=id=Wohnzimmer&scope=zone`   
 
 * **toggleMute**  
-With this request you can toggle mute for a whole zone or a single room
+With this request you can toggle mute for a whole zone or a single room  
+To toggle mute the whole zone you have to add the <b>scope</b> <em>(scope=zone)</em> parameter.  
+`/raumserver/controller/toggleMute`  
+`/raumserver/controller/toggleMute?id=Wohnzimmer`  
+`/raumserver/controller/toggleMute=id=Wohnzimmer&scope=zone`  
 
 ## Data Requests
 Data requests are always _sync_ requests and are made on following url  
