@@ -44,6 +44,17 @@ The volume may be set absolut or relative. For relative volume change you have t
 `/raumserver/controller/setVolume?value=25&id=Wohnzimmer&scope=zone`  
 `/raumserver/controller/setVolume?value=-5id=Wohnzimmer&scope=zone&relative=true`  
 
+* **fadeToVolume** 
+With this request you can fade the volume either for a whole zone or for a single room to a specific value
+`/raumserver/controller/fadeToVolume?value=25`  
+`/raumserver/controller/fadeToVolume?value=25&id=Wohnzimmer`  
+`/raumserver/controller/fadeToVolume?value=25&id=Wohnzimmer&scope=zone`  
+`/raumserver/controller/fadeToVolume?value=-5id=Wohnzimmer&scope=zone&relative=true`  
+
+* **mute**  
+
+* **toggleMute**  
+
 ## Data Requests
 Data requests are always _sync_ requests and are made on following url  
 `http://[ip]:[port]/raumserver/data/[requestCommand]`  
