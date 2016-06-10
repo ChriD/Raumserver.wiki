@@ -37,8 +37,8 @@ With this request you can jump to the prev track of the current playlist for a z
 
 * **seekToTrack**
 With this request you can jump/seek to a track  
-You can use <b>trackIndex</b> <em>(trackIndex=3)</em> parameter to jump to the given index (first track in list = 0) 
-You can use <b>trackNumber</b> <em>(trackNumber=4)</em> parameter to jump to the given number(first track in list = 1)   
+You can use <b>trackIndex</b> <em>(trackIndex=3)</em> parameter to jump to the given index (starts with 0)  
+You can use <b>trackNumber</b> <em>(trackNumber=4)</em> parameter to jump to the given number(starts with 1)  
 `/raumserver/controller/seekToTrack?trackIndex=3&id=Wohnzimmer`  
 `/raumserver/controller/seekToTrack?trackNumber=4&id=Wohnzimmer`  
 
