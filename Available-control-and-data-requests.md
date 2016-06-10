@@ -12,37 +12,37 @@ Control request can be sync or async(default) and are made on following url
 
 * **play**   
 With this request you can start or resume playing the current playlist for a zone or for all zones  
-http://10.0.0.1:8080/raumserver/controller/play  
-http://10.0.0.1:8080/raumserver/controller/play?id=Wohnzimmer
+`/raumserver/controller/play`  
+`/raumserver/controller/play?id=Wohnzimmer`
  
 * **stop**  
 With this request you can stop playing the current playlist for a zone or for all zones  
-http://10.0.0.1:8080/raumserver/controller/stop  
-http://10.0.0.1:8080/raumserver/controller/stop?id=Wohnzimmer
+`/raumserver/controller/stop`  
+`/raumserver/controller/stop?id=Wohnzimmer`
 
 * **pause**  
 With this request you can pause playing the current playlist for a zone or for all zones  
-http://10.0.0.1:8080/raumserver/controller/pause  
-http://10.0.0.1:8080/raumserver/controller/pause?id=Wohnzimmer
+`/raumserver/controller/pause`  
+`/raumserver/controller/pause?id=Wohnzimmer`
 
 * **next**  
 With this request you can jump to the next track of the current playlist for a zone or for all zones  
-http://10.0.0.1:8080/raumserver/controller/next  
-http://10.0.0.1:8080/raumserver/controller/next?id=Wohnzimmer
+`/raumserver/controller/next`  
+`/raumserver/controller/next?id=Wohnzimmer`
 
 * **prev**  
 With this request you can jump to the prev track of the current playlist for a zone or for all zones  
-http://10.0.0.1:8080/raumserver/controller/prev  
-http://10.0.0.1:8080/raumserver/controller/prev?id=Wohnzimmer
+`/raumserver/controller/prev`  
+`/raumserver/controller/prev?id=Wohnzimmer`
 
 * **setVolume**  
 With this request you can set the volume either for a whole zone or for a single room.  
 To set the value for the whole zone you have to add the <b>scope</b> <em>(scope=zone)</em> parameter.  
 The volume may be set absolut or relative. For relative volume change you have to add the <b>relative</b> <em>(relative=true)</em> parameter  
-http://10.0.0.1:8080/raumserver/controller/setVolume?value=25  
-http://10.0.0.1:8080/raumserver/controller/setVolume?value=25&id=Wohnzimmer  
-http://10.0.0.1:8080/raumserver/controller/setVolume?value=25&id=Wohnzimmer&scope=zone  
-http://10.0.0.1:8080/raumserver/controller/setVolume?value=-5id=Wohnzimmer&scope=zone&relative=true  
+`/raumserver/controller/setVolume?value=25`  
+`/raumserver/controller/setVolume?value=25&id=Wohnzimmer`  
+`/raumserver/controller/setVolume?value=25&id=Wohnzimmer&scope=zone`  
+`/raumserver/controller/setVolume?value=-5id=Wohnzimmer&scope=zone&relative=true`  
 
 ## Data Requests
 Data requests are always _sync_ requests and are made on following url  
