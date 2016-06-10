@@ -1,6 +1,6 @@
-* [Control Requests](#Control-Requests)
-* [Data Requests](#Data -Requests)
-* [General query values](#Data-Requests)
+* [Control Requests](#control-requests)
+* [Data Requests](#data-requests)
+* [General query values](#general-query-values)
 
 
 ## Control Requests
