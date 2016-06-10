@@ -14,6 +14,9 @@ _Get Information how to put a request to the server_
 * [View available control and data requests](Available-control-and-data-requests)  
 _Get information about all available commands you can use with the server_
 
+## Changelog
+[View changelog](changelog)
+
 ## Related projects
 
 The Raumserver daemon/service depends on two projects 
