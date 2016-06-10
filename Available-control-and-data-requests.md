@@ -7,7 +7,7 @@ There are _control requests_ like start or stop playing and there are _data requ
  
  
 ## Control Requests
-Control request are made on following url  
+Control request can be sync or async(default) and are made on following url  
 `http://[ip]:[port]/raumserver/controller/[requestCommand]`
 
 * **play**   
@@ -37,5 +37,5 @@ http://10.0.0.1:8080/raumserver/controller/prev?id=Wohnzimmer
 
 
 ## Data Requests
-Datarequest are made on following url  
-`http://[ip]:[port]/raumserver/data/[requestCommand]`
+Data requests are always _sync_ requests and are made on following url  
+`http://[ip]:[port]/raumserver/data/[requestCommand]`  
