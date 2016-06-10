@@ -1,4 +1,5 @@
-
+Raumserver is a webserver which is used to control the Raumfeld Multiroom System via http requests  
+It can be installed on raumfeld devices.
 
 ## Getting started
 ### Install
