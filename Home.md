@@ -1,12 +1,12 @@
 Raumserver is a webserver which is used to control the Raumfeld Multiroom System via http requests.
-It can be installed on raumfeld devices with the help of an installer or it can be installed manually on several acrhitectures and operating Systems
+It can be installed on raumfeld devices with the help of an installer or it can be installed manually on several acrhitectures and operating systems
 
 ## Getting started
 ### Install
 * [Install on Raumfeld device via installer application](Install-on-Raumfeld-device-via-installer-application)  
-_Use the Installer Application to install the Raumserver Daemon onto an Raumfeld device_
-* [Manual Install on windows or linux operating system](Manual-Install-on-windows-or-linux-operating-system)  
-_Install the Deamon or Service onto a Linux/Windows device (non Raumfeld device)_
+_Use the Installer Application to install the Raumserver daemon onto an Raumfeld device_
+* [Manual install on windows or linux operating system](Manual-Install-on-windows-or-linux-operating-system)  
+_Install the deamon or dervice onto a Linux/Windows device (non Raumfeld device)_
 
 ### Using the Server
 * [How to use the server](How-to-use-the-server)  
@@ -16,7 +16,7 @@ _Get information about all available commands you can use with the server_
 
 ## Related projects
 
-The Raumserver Daemon/Service depends on two projects 
+The Raumserver daemon/service depends on two projects 
 
 * [RaumkernelLib](https://github.com/ChriD/RaumkernelLib)  
 _C/C++ Library which can be used to control the Raumfeld Multiroom System_
