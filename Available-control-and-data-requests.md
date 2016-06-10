@@ -1,8 +1,10 @@
+# Requests
+
 * [Control Requests](#control-requests)
 * [Data Requests](#data-requests)
 * [General query values](#general-query-values)
-
-
+ 
+ 
 ## Control Requests
 Control request are made on following url  
 `http://[ip]:[port]/raumserver/controller/[requestCommand]`
