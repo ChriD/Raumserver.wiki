@@ -70,10 +70,21 @@ The duration of the fade can be specified by adding the <b>duration</b> <em>(dur
 `/raumserver/controller/fadeToVolume?value=-5id=Wohnzimmer&scope=zone&relative=true`  
 
 * **mute**  
+With this request you can mute a whole zone or a single room  
+To mute the whole zone you have to add the <b>scope</b> <em>(scope=zone)</em> parameter.  
+`/raumserver/controller/mute`  
+`/raumserver/controller/mute?id=Wohnzimmer`  
+`/raumserver/controller/mute=id=Wohnzimmer&scope=zone`  
 
 * **unMute**  
+With this request you can unmute a whole zone or a single room  
+To unmute the whole zone you have to add the <b>scope</b> <em>(scope=zone)</em> parameter.  
+`/raumserver/controller/unMute`  
+`/raumserver/controller/unMute?id=Wohnzimmer`  
+`/raumserver/controller/unMute=id=Wohnzimmer&scope=zone`   
 
 * **toggleMute**  
+With this request you can toggle mute for a whole zone or a single room
 
 ## Data Requests
 Data requests are always _sync_ requests and are made on following url  
