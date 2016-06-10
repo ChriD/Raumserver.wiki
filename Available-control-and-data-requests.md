@@ -35,6 +35,12 @@ With this request you can jump to the prev track of the current playlist for a z
 `/raumserver/controller/prev`  
 `/raumserver/controller/prev?id=Wohnzimmer`
 
+* **seekToTrack**
+
+* **seek**  
+
+* **setPlayMode**  
+
 * **setVolume**  
 With this request you can set the volume either for a whole zone or for a single room.  
 To set the value for the whole zone you have to add the <b>scope</b> <em>(scope=zone)</em> parameter.  
@@ -90,6 +96,22 @@ To toggle mute the whole zone you have to add the <b>scope</b> <em>(scope=zone)<
 `/raumserver/controller/toggleMute?id=Wohnzimmer`  
 `/raumserver/controller/toggleMute=id=Wohnzimmer&scope=zone`  
 
+* **addToZone**  
+
+* **createZone**  
+
+* **dropFromZone**  
+
+* **loadContainer**  
+
+* **loadPlaylist**  
+
+* **loadUri**  
+
+* **sleepTimer**  
+
 ## Data Requests
 Data requests are always _sync_ requests and are made on following url  
 `http://[ip]:[port]/raumserver/data/[requestCommand]`  
+
+* **getVersion**  
