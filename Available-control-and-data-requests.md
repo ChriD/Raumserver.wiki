@@ -44,8 +44,11 @@ The volume may be set absolut or relative. For relative volume change you have t
 `/raumserver/controller/setVolume?value=25&id=Wohnzimmer&scope=zone`  
 `/raumserver/controller/setVolume?value=-5id=Wohnzimmer&scope=zone&relative=true`  
 
-* **fadeToVolume** 
-With this request you can fade the volume either for a whole zone or for a single room to a specific value  
+* **fadeToVolume**  
+With this request you can fade the volume either for a whole zone or for a single room to a specific value.  
+To fade the value for the whole zone you have to add the <b>scope</b> <em>(scope=zone)</em> parameter.  
+The volume may be faded absolut or relative. For relative volume fade you have to add the <b>relative</b> <em>(relative=true)</em> parameter  
+The duration of the fade can be specified by adding the <b>duration</b> <em>(duration=2000)</em> parameter which value will be treated as milliseconds  
 `/raumserver/controller/fadeToVolume?value=25`  
 `/raumserver/controller/fadeToVolume?value=25&id=Wohnzimmer`  
 `/raumserver/controller/fadeToVolume?value=25&id=Wohnzimmer&duration=5000`  
