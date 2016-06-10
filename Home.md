@@ -19,7 +19,12 @@ _Get information about all available commands you can use with the server_
 The Raumserver Daemon/Service depends on two projects 
 
 * [RaumkernelLib](https://github.com/ChriD/RaumkernelLib)  
-_C/C++ Library which can be used to control the Raumfeld Multiroom System._
+_C/C++ Library which can be used to control the Raumfeld Multiroom System_
 * [RaumserverLib](https://github.com/ChriD/RaumserverLib)  
 _C/C++ Library to control the Raumfeld Multiroom System via HTTP Requests (WebServer)_
+
+The Raumserver-Installer App depends on one projects 
+
+* [RaumserverInstallerLib](https://github.com/ChriD/RaumserverInstallerLib)  
+_C/C++ Library which will do the Installation of the daemon to the raumfeld device_
 
