@@ -146,12 +146,12 @@ With this request you can load a stored playlist id into a zone playlist
 * **loadUri**  
 With this request you can load a uri into a zone playlist  
 You may use this for loading streams which are not accessible via the upnp server  
+Currently only direct urls will work (no playlist urls)  
 `/raumserver/controller/loadUri?id=Wohnzimmer&value=[urlencoded uri]`  
 `/raumserver/controller/loadUri?id=Wohnzimmer&value=http%3A%2F%2Fmp3channels.webradio.rockantenne.de%2Fheavy-metal`  
 
 ## Data Requests
 Data requests are always _sync_ requests and are made on following url  
-Currently only direct urls will work (no playlist urls)
 `http://[ip]:[port]/raumserver/data/[requestCommand]`  
 
 * **getVersion**  
