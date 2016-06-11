@@ -44,25 +44,23 @@ You can use <b>trackNumber</b> <em>(trackNumber=4)</em> parameter to jump to the
 
 * **seek**  
 With this request you can seek within a track  
-You can use <b>seektype</b> <em>(seektype=abs)</em> parameter to seek in absolute value (standard)  
-You can use <b>seektype</b> <em>(seektype=rel)</em> parameter to seek in relative value  
 The <b>value</b> parameter is in milliseconds  
 `/raumserver/controller/seek?id=Wohnzimmer&value=3000`  
-`/raumserver/controller/seek?id=Wohnzimmer&value=3000&seektype=abs`  
-`/raumserver/controller/seek?id=Wohnzimmer&value=-2000&seektype=rel`  
 
 * **setPlayMode**  
 With this request you can set the play mode for a zone or for all zones  
 Available play modes are <em>NORMAL, SHUFFLE, REPEAT_ONE, REPEAT_ALL</em>  
-`/raumserver/controller/setPlayMode?mode=SHUFFLE`
+`/raumserver/controller/setPlayMode?mode=SHUFFLE`  
 `/raumserver/controller/setPlayMode?id=Wohnzimmer&mode=SHUFFLE`  
 `/raumserver/controller/setPlayMode?id=Wohnzimmer&mode=REPEAT_ALL`    
 
 * **sleepTimer**  
 With this request you can set a sleep timer for a zone or for all zones  
-You can use <b>secondsUntilSleep</b> <em>(seektype=120)</em> parameter to set the remaining playing time in seconds  
-You can use <b>secondsForVolumeRamp</b> <em>(secondsForVolumeRamp=120)</em> parameter to set the ramp for the volume decrease  
-`/raumserver/controller/sleepTimer?secondsUntilSleep=600`
+You can use <b>secondsUntilSleep</b> <em>(seektype=120)</em> parameter to set the remaining playing time in seconds. If you set <em>secondsUntilSleep</em> to 0 (secondsUntilSleep=0) the sleeptimer is canceled  
+You can use <b>secondsForVolumeRamp</b> <em>(secondsForVolumeRamp=120)</em> parameter to set the ramp for the volume 
+decrease in seconds
+`/raumserver/controller/sleepTimer?secondsUntilSleep=0`  
+`/raumserver/controller/sleepTimer?secondsUntilSleep=600`  
 `/raumserver/controller/sleepTimer?id=Wohnzimmer&secondsUntilSleep=600`  
 `/raumserver/controller/sleepTimer?id=Wohnzimmer&secondsUntilSleep=1200&secondsForVolumeRamp=120`  
 
