@@ -52,8 +52,19 @@ The <b>value</b> parameter is in milliseconds
 `/raumserver/controller/seek?id=Wohnzimmer&value=-2000&seektype=rel`  
 
 * **setPlayMode**  
+With this request you can set the play mode for a zone or for all zones  
+Available play modes are <em>NORMAL, SHUFFLE, REPEAT_ONE, REPEAT_ALL</em>  
+`/raumserver/controller/setPlayMode?mode=SHUFFLE`
+`/raumserver/controller/setPlayMode?id=Wohnzimmer&mode=SHUFFLE`  
+`/raumserver/controller/setPlayMode?id=Wohnzimmer&mode=REPEAT_ALL`    
 
 * **sleepTimer**  
+With this request you can set a sleep timer for a zone or for all zones  
+You can use <b>secondsUntilSleep</b> <em>(seektype=120)</em> parameter to set the remaining playing time in seconds  
+You can use <b>secondsForVolumeRamp</b> <em>(secondsForVolumeRamp=120)</em> parameter to set the ramp for the volume decrease  
+`/raumserver/controller/sleepTimer?secondsUntilSleep=600`
+`/raumserver/controller/sleepTimer?id=Wohnzimmer&secondsUntilSleep=600`  
+`/raumserver/controller/sleepTimer?id=Wohnzimmer&secondsUntilSleep=1200&secondsForVolumeRamp=120`  
 
 * **setVolume**  
 With this request you can set the volume either for a whole zone or for a single room.  
