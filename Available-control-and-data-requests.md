@@ -156,4 +156,11 @@ They can be called by following url
 `http://[ip]:[port]/raumserver/data/[requestCommand]`  
 
 * **getVersion**  
-This request returns the current version information of the raumkernel and raumserver libraries that are used
+This request returns the current version information of the raumkernel and raumserver libraries that are used  
+`/raumserver/data/getVersion`    
+
+* **getZoneConfig**  
+This request returns the current zone configuration and the unasigned rooms (in an empty zone)  
+This request has the ability for long polling by providing the updateId parameter  
+`/raumserver/data/getZoneConfig`  
+`/raumserver/data/getZoneConfig?updateId=[updateId]`  
