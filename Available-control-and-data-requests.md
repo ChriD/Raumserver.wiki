@@ -133,8 +133,15 @@ With this request you can drop a room from a zone
 `/raumserver/controller/dropFromZone?id=Wohnzimmer`   
   
 * **loadContainer**  
+With this request you can load a container id into a zone playlist  
+A container id is a id which is used by a upnp media server to define for example playlists, albums, artists aso.  
+`/raumserver/controller/loadContainer?id=Wohnzimmer&value=[urlencoded container id]`  
+`/raumserver/controller/loadContainer?id=Wohnzimmer&value=0%2FFavorites%2FMyFavorites%2F20433`  
 
 * **loadPlaylist**  
+With this request you can load a stored playlist id into a zone playlist  
+`/raumserver/controller/loadPlaylist?id=Wohnzimmer&value=[urlencoded playlist name]`  
+`/raumserver/controller/loadPlaylist?id=Wohnzimmer&value=Rock`  
 
 * **loadUri**  
 
