@@ -120,12 +120,22 @@ To toggle mute the whole zone you have to add the <b>scope</b> <em>(scope=zone)<
 `/raumserver/controller/toggleMute?id=Wohnzimmer`  
 `/raumserver/controller/toggleMute=id=Wohnzimmer&scope=zone`  
 
-* **addToZone**  
-
 * **createZone**  
+With this request you can create a zone from one or more rooms  
+To create a zone with more rooms use ',' for room id separation  
+`/raumserver/controller/createZone?id=Wohnzimmer`  
+`/raumserver/controller/createZone?id=Wohnzimmer,Schlafzimmer`  
+
+* **addToZone**  
+With this request you can add one ore more rooms to a zone  
+To add multiple rooms to a zone use ',' for room id separation  
+`/raumserver/controller/addToZone?id=Wohnzimmer&zoneId=Badezimmer`  
+`/raumserver/controller/addToZone?id=Wohnzimmer,Schlafzimmer&zoneId=Badezimmer`  
 
 * **dropFromZone**  
-
+With this request you can drop a room from a zone  
+`/raumserver/controller/dropFromZone?id=Wohnzimmer`   
+  
 * **loadContainer**  
 
 * **loadPlaylist**  
