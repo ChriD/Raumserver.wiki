@@ -21,5 +21,6 @@ _There are icons on in the device list that informs you if there is ssh access t
 _This may take a while because the installer application does look for new versions of the server on the net and will download and extract it._
 
 * Install may be a success or may throw errors. If there are errors check the install log.
-
- 
+* <b>ATTENTION!</b>  
+Currently the raumserver daemon will be removed when updating the raumfeld device to a new version  
+I am in contact with the raumfeld developers to solve this issue.
