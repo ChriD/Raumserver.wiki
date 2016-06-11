@@ -46,7 +46,7 @@ You can use <b>trackNumber</b> <em>(trackNumber=4)</em> parameter to jump to the
 With this request you can seek within a track  
 You can use <b>seektype</b> <em>(seektype=abs)</em> parameter to seek in absolute value (standard)  
 You can use <b>seektype</b> <em>(seektype=rel)</em> parameter to seek in relative value  
-The <b>valur</b> parameter is in milliseconds
+The <b>value</b> parameter is in milliseconds  
 `/raumserver/controller/seek?id=Wohnzimmer&value=3000`  
 `/raumserver/controller/seek?id=Wohnzimmer&value=3000&seektype=abs`  
 `/raumserver/controller/seek?id=Wohnzimmer&value=-2000&seektype=rel`  
