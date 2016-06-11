@@ -22,5 +22,6 @@ _This may take a while because the installer application does look for new versi
 
 * Install may be a success or may throw errors. If there are errors check the install log.
 * <b>ATTENTION!</b>  
-Currently the raumserver daemon will be removed when updating the raumfeld device to a new version  
+Currently the raumserver daemon will be removed when updating the raumfeld device to a new raumfeld version
+and has to be reinstalled again with the installer  
 I am in contact with the raumfeld developers to solve this issue.
