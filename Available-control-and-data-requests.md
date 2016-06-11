@@ -151,7 +151,9 @@ Currently only direct urls will work (no playlist urls)
 `/raumserver/controller/loadUri?id=Wohnzimmer&value=http%3A%2F%2Fmp3channels.webradio.rockantenne.de%2Fheavy-metal`  
 
 ## Data Requests
-Data requests are always _sync_ requests and are made on following url  
+Data requests are in JSON format and are always _sync_ requests  
+They can be called by following url  
 `http://[ip]:[port]/raumserver/data/[requestCommand]`  
 
 * **getVersion**  
+This request returns the current version information of the raumkernel and raumserver libraries that are used
