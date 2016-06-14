@@ -161,6 +161,7 @@ This request returns the current version information of the raumkernel and raums
 
 * **getZoneConfig**  
 This request returns the current zone configuration and the unasigned rooms (in an empty zone)  
-This request has the ability for long polling by providing the updateId parameter  
+This request has the ability for long polling by providing the updateId parameter which is returned 
+on the first request in the reposonse header
 `/raumserver/data/getZoneConfig`  
 `/raumserver/data/getZoneConfig?updateId=[updateId]`  
