@@ -165,3 +165,20 @@ This request has the ability for long polling by providing the updateId paramete
 on the first request in the Response header  
 `/raumserver/data/getZoneConfig`  
 `/raumserver/data/getZoneConfig?updateId=[updateId]`  
+
+* **getMediaList**  
+This request returns a list of media items that are currently loaded in the zone playlist
+If aou pass parameter 
+This request has the ability for long polling by providing the updateId parameter which is returned
+on the first request in the Response header  
+`/raumserver/data/getMediaList?id=[ecoded container uri]`  
+`/raumserver/data/getMediaList?id=0%2FFavorites%2FMyFavorites`  
+`/raumserver/data/getMediaList?id=0%2FFavorites%2FMyFavorites&updateId=[updateId]`   
+
+* **getZoneMediaList**  
+This request returns a list of media items that are currently loaded in the zone playlist  
+To load the list from cache you have to add the <b>useCache</b> <em>(useCache=true)</em> parameter.  
+This request has the ability for long polling by providing the updateId parameter which is returned
+on the first request in the Response header  
+`/raumserver/data/getZoneMediaList?id=Wohnzimmer`  
+`/raumserver/data/getZoneMediaList?id=Wohnzimmer&updateId=[updateId]`   
