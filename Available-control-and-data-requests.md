@@ -182,3 +182,6 @@ This request has the ability for long polling by providing the updateId paramete
 on the first request in the Response header  
 `/raumserver/data/getZoneMediaList?id=Wohnzimmer`  
 `/raumserver/data/getZoneMediaList?id=Wohnzimmer&updateId=[updateId]`   
+
+* **getRendererState**  
+tbd  
