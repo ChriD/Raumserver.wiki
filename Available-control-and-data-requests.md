@@ -167,9 +167,9 @@ on the first request in the Response header
 `/raumserver/data/getZoneConfig?updateId=[updateId]`  
 
 * **getMediaList**  
-This request returns a list of media items that are currently loaded in the zone playlist
-If aou pass parameter 
-This request has the ability for long polling by providing the updateId parameter which is returned
+This request returns a list of media items for the Container id that's passed  
+This request has the ability for long polling by providing the updateId parameter which is returned  
+To load the list from cache you have to add the <b>useCache</b> <em>(useCache=true)</em> parameter.  
 on the first request in the Response header  
 `/raumserver/data/getMediaList?id=[ecoded container uri]`  
 `/raumserver/data/getMediaList?id=0%2FFavorites%2FMyFavorites`  
