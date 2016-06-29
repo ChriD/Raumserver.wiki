@@ -49,7 +49,7 @@ The <b>value</b> parameter is in milliseconds
 
 * **setPlayMode**  
 With this request you can set the play mode for a zone or for all zones  
-Available play modes are <em>NORMAL, SHUFFLE, REPEAT_ONE, REPEAT_ALL</em>  
+Available play modes are <em>NORMAL, SHUFFLE, REPEAT_ONE, REPEAT_ALL, RANDOM (Shuffle + Repeat All)</em>  
 `/raumserver/controller/setPlayMode?mode=SHUFFLE`  
 `/raumserver/controller/setPlayMode?id=Wohnzimmer&mode=SHUFFLE`  
 `/raumserver/controller/setPlayMode?id=Wohnzimmer&mode=REPEAT_ALL`    
