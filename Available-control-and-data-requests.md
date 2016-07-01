@@ -150,6 +150,15 @@ Currently only direct urls will work (no playlist urls)
 `/raumserver/controller/loadUri?id=Wohnzimmer&value=[urlencoded uri]`  
 `/raumserver/controller/loadUri?id=Wohnzimmer&value=http%3A%2F%2Fmp3channels.webradio.rockantenne.de%2Fheavy-metal`  
 
+* **loadShuffle**  
+With this request you can load a shuffle into a zone playlist  
+Use the <b>source</b> <em>(source=RecentArtists)</em> parameter to define the type of the shuffle.  
+Valid types are <em>RecentArtists, TopArtists, All, Genre, Artists</em>   
+Whereat <em>Genre, Artists</em> you may add the <b>selection</b> <em>(selection=RecentArtists)</em> paramter which ranges the shuffle source  
+`/raumserver/controller/loadShuffle?id=Wohnzimmer&source=TopArtists`  
+`/raumserver/controller/loadShuffle?id=Wohnzimmer&source=Genre&selection=TODO@@@`  
+
+
 ## Data Requests
 Data requests are in JSON format and are always _sync_ requests  
 They can be called by following url  
