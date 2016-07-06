@@ -193,4 +193,11 @@ on the first request in the Response header
 `/raumserver/data/getZoneMediaList?id=Wohnzimmer&updateId=[updateId]`   
 
 * **getRendererState**  
-tbd  
+This request returns the renderer state for one or all zones (eg. virtual renderers)  
+Use the <b>listAll</b> <em>(listAll=true)</em> parameter to include renderers without connections to a zone    
+This request has the ability for long polling by providing the updateId parameter which is returned 
+on the first request in the Response header   
+`http://10.0.0.6:8080/raumserver/data/getRendererState`  
+`http://10.0.0.6:8080/raumserver/data/getRendererState?updateId=[updateId]`  
+`http://10.0.0.6:8080/raumserver/data/getRendererState?id=Wohnzimmer`  
+`http://10.0.0.6:8080/raumserver/data/getRendererState?listAll=true`  
