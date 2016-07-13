@@ -2,7 +2,7 @@
 _[download Raumserver-Installer for windows](http://bassmaniacs.com/data/appBinaries/raumserverInstaller/currentVersion/raumserverInstaller_windows.zip)_  
 _[download Raumserver-Installer for linux x64](http://bassmaniacs.com/data/appBinaries/raumserverInstaller/currentVersion/raumserverInstaller_linuxX64.tar.gz)_
 
-* If you are on windows install Visual Studio C++ 2013 Runtimes from here  
+* If you are on windows install Visual Studio C++ 2013 Runtimes from here if you have problems with missing dll's  
 _[VS2013 C++ Runtimes](https://www.microsoft.com/de-de/download/details.aspx?id=40784)_
 
 * Be sure you have SSH Access to the raumfeld device you want to install the server  
