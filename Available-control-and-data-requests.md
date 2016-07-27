@@ -56,7 +56,7 @@ Available play modes are <em>NORMAL, SHUFFLE, REPEAT_ONE, REPEAT_ALL, RANDOM (Sh
 
 * **sleepTimer**  
 With this request you can set a sleep timer for a zone or for all zones  
-You can use <b>secondsUntilSleep</b> <em>(seektype=120)</em> parameter to set the remaining playing time in seconds  
+You can use <b>secondsUntilSleep</b> <em>(secondsUntilSleep=120)</em> parameter to set the remaining playing time in seconds  
 If you set <em>secondsUntilSleep</em> to 0 (secondsUntilSleep=0) the sleeptimer is canceled  
 You can use <b>secondsForVolumeRamp</b> <em>(secondsForVolumeRamp=120)</em> parameter to set the ramp for the volume 
 decrease in seconds  
