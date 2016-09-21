@@ -154,7 +154,7 @@ Currently only direct urls will work (no playlist urls)
 With this request you can load a shuffle into a zone playlist  
 Use the <b>source</b> <em>(source=RecentArtists)</em> parameter to define the type of the shuffle.  
 Valid types are <em>RecentArtists, TopArtists, All, Genre, Artists</em>   
-Whereat <em>Genre, Artists</em> you may add the <b>selection</b> <em>(selection=RecentArtists)</em> paramter which ranges the shuffle source  
+Whereat <em>Genre, Artists</em> you may add the <b>selection</b> <em>(selection=TODO@@@)</em> paramter which ranges the shuffle source  
 `/raumserver/controller/loadShuffle?id=Wohnzimmer&source=TopArtists`  
 `/raumserver/controller/loadShuffle?id=Wohnzimmer&source=Genre&selection=TODO@@@`  
 
