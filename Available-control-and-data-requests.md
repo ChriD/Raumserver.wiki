@@ -164,13 +164,13 @@ I am not sure what this one does O_o
 `/raumserver/controller/enterAutomaticStandby?id=Bad`  
 
 * **enterManualStandby**  
-With this request you can set a device to standby(eco) mode if the device does have the option (2nd Gen)
-`/raumserver/controller/enterManualStandby
+With this request you can set a device to standby(eco) mode if the device does have the option (2nd Gen)  
+`/raumserver/controller/enterManualStandby  
 `/raumserver/controller/enterManualStandby?id=Bad`  
 
 * **leaveStandby**  
-With this request you can leave the standby(eco) mode if the device does have the option (2nd Gen)
-`/raumserver/controller/leaveStandby
+With this request you can leave the standby(eco) mode if the device does have the option (2nd Gen)  
+`/raumserver/controller/leaveStandby  
 `/raumserver/controller/leaveStandby?id=Bad`  
 
 
