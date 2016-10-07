@@ -159,18 +159,18 @@ Whereat <em>Genre, Artists</em> you may add the <b>selection</b> <em>(selection=
 `/raumserver/controller/loadShuffle?id=Wohnzimmer&source=Genre&selection=TODO@@@`  
 
 * **enterAutomaticStandby**  
-I am not sure what this one does O_o
-`/raumserver/controller/enterAutomaticStandby
+I am not sure what this one does O_o  
+`/raumserver/controller/enterAutomaticStandby`  
 `/raumserver/controller/enterAutomaticStandby?id=Bad`  
 
 * **enterManualStandby**  
 With this request you can set a device to standby(eco) mode if the device does have the option (2nd Gen)  
-`/raumserver/controller/enterManualStandby  
+`/raumserver/controller/enterManualStandby`  
 `/raumserver/controller/enterManualStandby?id=Bad`  
 
 * **leaveStandby**  
 With this request you can leave the standby(eco) mode if the device does have the option (2nd Gen)  
-`/raumserver/controller/leaveStandby  
+`/raumserver/controller/leaveStandby`  
 `/raumserver/controller/leaveStandby?id=Bad`  
 
 
