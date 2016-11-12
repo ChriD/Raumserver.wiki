@@ -8,6 +8,8 @@ It can be installed on raumfeld devices with the help of an installer or it can 
 _Use the Installer Application to install the Raumserver daemon onto an Raumfeld device_
 * [Manual install on windows or linux operating system](Manual-Install-on-windows-or-linux-operating-system)  
 _Install the deamon or dervice onto a Linux/Windows device (non Raumfeld device)_
+* [Manual install on raumfeld devices](Manual install on raumfeld devices)  
+_Install the deamon to a Raumfeld device by hand
 
 ### Using the Server
 * [How to use the server](How-to-use-the-server)  
