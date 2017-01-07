@@ -7,8 +7,8 @@ There are _control requests_ like start or stop playing and there are _data requ
  
  
 ## Control Requests
-Control request can be sync or async(default) and are made on following url  
-`http://[ip]:[port]/raumserver/controller/[requestCommand]`
+Control request can be sync(default) or async and are made on following url  
+`http://[ip]:[port]/raumserver/controller/[requestCommand]?sync=false`
 
 * **play**   
 With this request you can start or resume playing the current playlist for a zone or for all zones  
